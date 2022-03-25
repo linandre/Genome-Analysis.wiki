@@ -1,8 +1,10 @@
-# **Background**
+# Aim of project
 
-This project is based on the paper by Thrash et al (2017): [Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”](https://journals.asm.org/doi/10.1128/mBio.01017-17). 
+The aim of this project is to learn how to analyze metagenomic and metatranscriptomic data. For that, metagenomic data from [Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”](https://journals.asm.org/doi/10.1128/mBio.01017-17) by Thrash et al (2017), was used to determine the different bacterioplankton lineages present in the Northern Gulf of Mexico (nGOM) "Dead Zone" and their metabolic roles using transcriptomic data.
 
-They used a shotgun metagenomic and metatranscriptomic approach to try to find previously identified "cosmopolitan bacterioplankton lineages that have eluded cultivation", and investigate their metabolic activity in the northern Gulf of Mexico.
+# Background
+
+Thrash et al used a shotgun metagenomic and metatranscriptomic approach to try to find previously identified "cosmopolitan bacterioplankton lineages that have eluded cultivation", and investigate their metabolic activity in the northern Gulf of Mexico.
 
 # Analysis
 | Week | Analysis | Program | Time|
