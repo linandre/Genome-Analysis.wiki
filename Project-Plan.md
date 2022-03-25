@@ -2,6 +2,8 @@
 
 This project is based on the paper by Thrash et al (2017): [Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”](https://journals.asm.org/doi/10.1128/mBio.01017-17). 
 
+They used a shotgun metagenomic and metatranscriptomic approach to try to find previously identified "cosmopolitan bacterioplankton lineages that have eluded cultivation", and investigate their metabolic activity in the northern Gulf of Mexico.
+
 | Week | Analysis | Program | Time|
 | :--: | :--: | :--: | :--: |
 | 1 | Quality control of untrimmed RNA |FastQC | 20 minutes |
