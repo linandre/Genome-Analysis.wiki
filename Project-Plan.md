@@ -1,4 +1,4 @@
-Welcome to the Genome-Analysis wiki!
+# Welcome to the Genome-Analysis wiki!
 | Week | Analysis | Program | Time|
 | :--: | :--: | :--: | :--: |
 | 1 | Quality control of untrimmed RNA |FastQC | 20 minutes |
