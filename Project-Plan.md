@@ -7,7 +7,7 @@ The aim of this project is to learn how to analyze metagenomic and metatranscrip
 Thrash et al used a shotgun metagenomic and metatranscriptomic approach to try to find previously identified "cosmopolitan bacterioplankton lineages that have eluded cultivation", and investigate their metabolic activity in the northern Gulf of Mexico.
 
 # Analysis
-| Week | Analysis | Program | Time|
+| Week | Analysis | Software | Time |
 | :--: | :--: | :--: | :--: |
 | 1 | Quality control of untrimmed RNA |FastQC | 20 minutes |
 | 1 | Trimming RNA | Trimmomatic | 15 minutes |
