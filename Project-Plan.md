@@ -19,4 +19,4 @@ They used a shotgun metagenomic and metatranscriptomic approach to try to find p
 | 4 | RNA functional and structural annotation | Prokka | 1 hour |
 | 4 | RNA functional annotation | EggNOGmapper| 1 hour |
 | 5 | Phylogenetic placement | PhyloPhlan| 6 hours |
-| 6 |  | |  |
+| 6 | Extra analysis | |  |
