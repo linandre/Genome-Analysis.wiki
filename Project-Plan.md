@@ -1,6 +1,6 @@
 # **Background**
 
-This project is based on the paper by Thrash et al (2017): [Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”](https://journals.asm.org/doi/10.1128/mBio.01017-17) 
+This project is based on the paper by Thrash et al (2017): [Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”](https://journals.asm.org/doi/10.1128/mBio.01017-17). 
 
 | Week | Analysis | Program | Time|
 | :--: | :--: | :--: | :--: |
