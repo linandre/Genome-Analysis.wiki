@@ -16,9 +16,9 @@ Thrash et al used a shotgun metagenomic and metatranscriptomic approach to try t
 | 2 | DNA assembly evaluation | Quast | Fasta | Report files | 45 minutes | 2 |
 | 2 | Binning | Metabat | Fasta | Fatsa |30 minutes | 2 |
 | 3 | Bin evaluation | CheckM| Fasta | Report files |2 hours | 2 |
-| 3 | Mapping RNA to bins | BWA & samtools|   |  |6 hours |  |
-| 4 | Read coverage | samtools |   |  |2 hours |  |
-| 4 | RNA functional and structural annotation | Prokka |  |  | 1 hour | 2 |
+| 3 | Mapping RNA to bins | BWA & samtools|  Fasta/FastQ | Alignment in SAM format |6 hours | 2 |
+| 4 | Read coverage | SAMtools |   |  |2 hours |  |
+| 4 | RNA functional and structural annotation | Prokka | Fasta | Annotations in GFF3 format & other standards-compliant output files | 1 hour | 2 |
 | 4 | RNA functional annotation | EggNOGmapper|  |  |1 hour |  |
-| 5 | Phylogenetic placement | PhyloPhlan| Genome file & Multifasta (.faa) | Newick tree file + PhyloXML file | 6 hours | 2 |
+| 5 | Phylogenetic placement | Phylophlan| Genome file & Multifasta (.faa) | Newick tree file & PhyloXML file | 6 hours | 2 |
 | 6 | Extra analysis |  |  | |  |  |
