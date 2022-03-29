@@ -9,8 +9,8 @@ Thrash et al used a shotgun metagenomic and metatranscriptomic approach to try t
 # Analysis
 | Week | Analysis | Software | Input Data | Output Data | Running time | Cores|
 | :--: | :--: | :--: | :--: |
-| 1 | Quality control of untrimmed RNA |FastQC |  |  | 15 minutes |  |
-| 1 | Trimming RNA | Trimmomatic |  |  | 15 minutes |  |
+| 1 | Quality control of untrimmed RNA |FastQC | jug |  jyfj | 15 minutes | - |
+| 1 | Trimming RNA | Trimmomatic | jf | jhvfj | 15 minutes | - |
 | 1 | Quality control of trimmed DNA and RNA |FastQC |  |  | 15 minutes |  |
 | 1 | DNA assembly | Megahit |  |  | 6 hours |  |
 | 2 | DNA assembly evaluation | Quast |  |  | 45 minutes |  |
