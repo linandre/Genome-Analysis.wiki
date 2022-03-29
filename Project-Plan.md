@@ -10,13 +10,13 @@ Thrash et al used a shotgun metagenomic and metatranscriptomic approach to try t
 | Week | Analysis | Software | Input Data | Output Data | Running time | Cores|
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: | 
 | 1 | Quality control of untrimmed RNA | FastQC | FastQ |  HTML file | 15 minutes | 1 |
-| 1 | Trimming RNA | Trimmomatic | FastQ | jhvfj | 15 minutes | 2 |
+| 1 | Trimming RNA | Trimmomatic | FastQ | FastQ | 15 minutes | 2 |
 | 1 | Quality control of trimmed DNA and RNA | FastQC | FastQ |  HTML report | 15 minutes | 1 |
 | 1 | DNA assembly | Megahit | FastQ | Fasta | 6 hours | 2 |
 | 2 | DNA assembly evaluation | Quast | Fasta | Report files | 45 minutes | 2 |
 | 2 | Binning | Metabat | Fasta | Fatsa |30 minutes | 2 |
-| 3 | Bin evaluation | CheckM| Fasta | Report files | 2 hours | 2 |
-| 3 | Mapping RNA to bins | BWA & samtools|  Fasta/FastQ | Alignment in SAM format |6 hours | 2 |
+| 3 | Bin evaluation | CheckM| Fasta | Report file | 2 hours | 2 |
+| 3 | Mapping RNA to bins | BWA |  Fasta/FastQ | Alignment in SAM format | 6 hours | 2 |
 | 4 | Read coverage | SAMtools |   |  |2 hours | 1 |
 | 4 | RNA functional and structural annotation | Prokka | Fasta | Annotations in GFF3 format & other standards-compliant output files | 1 hour | 2 |
 | 4 | RNA functional annotation | EggNOGmapper|  |  | 1 hour | 1 |
