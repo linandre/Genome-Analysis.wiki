@@ -36,9 +36,9 @@ Thrash et al used a shotgun metagenomic and metatranscriptomic approach to try t
 
 The data in this project is stored in two main folders:
 
-Data :arrow_right: Program output data in individual folders for each step
+Data :arrow_right: Program output data in individual folders for each step of analysis.
 
-Code :arrow_right: script files for pipeline steps
+Code :arrow_right: script files for pipeline steps.
 
 The raw data is stored in a separate file, not uploaded to github.
 
