@@ -8,6 +8,7 @@ Thrash et al used a shotgun metagenomic and metatranscriptomic approach to try t
  DNA Data
  * D1 :arrow_right: oxic profile (4.12 mg/L) :arrow_right: accession number SAMN05791315 :arrow_right: SRR4342129 
  * D3 :arrow_right: hypoxic profile (0.4 mg/L) :arrow_right: accession number SAMN05791317 :arrow_right: SRR4342133
+
 RNA Data
  * D1 :arrow_right: oxic profile (4.12 mg/L) :arrow_right: accession number SAMN05791321 :arrow_right: SRR4342137 
  * D3 :arrow_right: hypoxic profile (0.4 mg/L) :arrow_right: accession number SAMN05791323 :arrow_right: SRR4342139
