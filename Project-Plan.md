@@ -41,6 +41,7 @@ Data :arrow_right: Program output data in individual folders for each step
 Code :arrow_right: script files for pipeline steps
 
 The raw data is stored in a separate file, not uploaded to github.
+More details about the names of the folders and the results can be found on the README.md on data folder.
 
 
 
