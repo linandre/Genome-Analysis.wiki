@@ -21,7 +21,7 @@ Thrash et al used a shotgun metagenomic and metatranscriptomic approach to try t
 | 1 | Quality control of untrimmed RNA | [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) | FastQ |  HTML file & images | 15 minutes | 1 |
 | 1 | Trimming RNA | [Trimmomatic](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf) | FastQ | FastQ | 15 minutes | 2 |
 | 1 | Quality control of trimmed DNA and RNA | [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) | FastQ |  HTML report & images | 15 minutes | 1 |
-| 1 | DNA assembly | Megahit | FastQ | Fasta | 6 hours | 2 |
+| 1 | DNA assembly | [Megahit](https://www.metagenomics.wiki/tools/assembly/megahit) | FastQ | Fasta | 6 hours | 2 |
 | 2 | DNA assembly evaluation | Quast | Fasta | Report files | 45 minutes | 2 |
 | 2 | Binning | Metabat | Fasta | Fatsa |30 minutes | 2 |
 | 3 | Bin evaluation | CheckM| Fasta | Report file | 2 hours | 2 |
