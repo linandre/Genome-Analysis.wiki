@@ -8,6 +8,7 @@ Thrash et al used a shotgun metagenomic and metatranscriptomic approach to try t
 
  * D1 :arrow_right: oxic profile (4.12 mg/L) :arrow_right: accession number SAMN05791315 :arrow_right: SRR4342129
  * D3 :arrow_right: hypoxic profile (0.4 mg/L) :arrow_right: accession number SAMN05791317 :arrow_right: SRR4342133
+Also for RNA
 
 # Analysis
 | Week | Analysis | Software | Input Data | Output Data | Running time | Cores|
@@ -25,3 +26,8 @@ Thrash et al used a shotgun metagenomic and metatranscriptomic approach to try t
 | 4 | RNA functional annotation | EggNOGmapper|  |  | 1 hour | 1 |
 | 5 | Phylogenetic placement | Phylophlan| Genome file & Multifasta (.faa) | Newick tree file & PhyloXML file | 6 hours | 2 |
 | 6 | Extra analysis |  |  | |  |  |
+
+#Data Organization 
+scheme
+
+
