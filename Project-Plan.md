@@ -5,10 +5,13 @@ The aim of this project is to learn how to analyze metagenomic and metatranscrip
 # Background
 
 Thrash et al used a shotgun metagenomic and metatranscriptomic approach to try to find previously identified "cosmopolitan bacterioplankton lineages that have eluded cultivation", and investigate their metabolic activity in the northern Gulf of Mexico. They used a total of six samples, four represented hypoxic profiles and 2 for oxic profiles. For this project only two samples will be used:
-
- * D1 :arrow_right: oxic profile (4.12 mg/L) :arrow_right: accession number SAMN05791315 :arrow_right: SRR4342129
+ DNA Data
+ * D1 :arrow_right: oxic profile (4.12 mg/L) :arrow_right: accession number SAMN05791315 :arrow_right: SRR4342129 
  * D3 :arrow_right: hypoxic profile (0.4 mg/L) :arrow_right: accession number SAMN05791317 :arrow_right: SRR4342133
-Also for RNA
+RNA Data
+ * D1 :arrow_right: oxic profile (4.12 mg/L) :arrow_right: accession number SAMN05791321 :arrow_right: SRR4342137 
+ * D3 :arrow_right: hypoxic profile (0.4 mg/L) :arrow_right: accession number SAMN05791323 :arrow_right: SRR4342139
+
 
 # Analysis
 | Week | Analysis | Software | Input Data | Output Data | Running time | Cores|
