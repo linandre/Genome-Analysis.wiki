@@ -33,6 +33,13 @@ Thrash et al used a shotgun metagenomic and metatranscriptomic approach to try t
 | 6 | Extra analysis |  |  | |  |  |
 
 # Data Organization 
-scheme
+
+The data in this project is stored in two main folders:
+
+Data --> Program output data in individual folders for each step
+Code --> script files for pipeline steps
+
+The raw data is stored in a separate file, not uploaded to github.
+
 
 
