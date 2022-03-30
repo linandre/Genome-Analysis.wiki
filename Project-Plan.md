@@ -27,7 +27,7 @@ Also for RNA
 | 5 | Phylogenetic placement | Phylophlan| Genome file & Multifasta (.faa) | Newick tree file & PhyloXML file | 6 hours | 2 |
 | 6 | Extra analysis |  |  | |  |  |
 
-#Data Organization 
+# Data Organization 
 scheme
 
 
